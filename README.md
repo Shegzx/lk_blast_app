@@ -1,5 +1,7 @@
 # Lk_blast
 
+The project leverages machine learning algorithms and data analysis techniques to improve blasting outcomes of rock deposits.
+
 
 
 ## Getting started
